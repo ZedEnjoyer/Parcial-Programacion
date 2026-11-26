@@ -1,13 +1,13 @@
-package src.dao;
+package dao;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
-import src.Excepciones.VehiculoYaDentroException;
-import src.modelo.Vehiculo;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
+import Excepciones.VehiculoYaDentroException;
+import modelo.Vehiculo;
 
 public interface VehiculoDAO {
     void guardar(Vehiculo vehiculo) throws SQLException, VehiculoYaDentroException;

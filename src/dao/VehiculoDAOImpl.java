@@ -1,4 +1,4 @@
-package src.dao;
+package dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -12,11 +12,11 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
-import src.Excepciones.VehiculoYaDentroException;
-import src.factory.CreadorVehiculo;
-import src.modelo.Vehiculo;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
+import Excepciones.VehiculoYaDentroException;
+import factory.CreadorVehiculo;
+import modelo.Vehiculo;
 
 public class VehiculoDAOImpl implements VehiculoDAO {
     private static final DateTimeFormatter FORMATO = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");

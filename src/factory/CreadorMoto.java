@@ -1,10 +1,10 @@
-package src.factory;
+package factory;
 import java.time.LocalDateTime;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
-import src.modelo.Moto;
-import src.modelo.Vehiculo;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
+import modelo.Moto;
+import modelo.Vehiculo;
 
 public class CreadorMoto extends CreadorVehiculo {
     @Override

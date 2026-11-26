@@ -1,4 +1,4 @@
-package src.Excepciones;
+package Excepciones;
 public class VehiculoYaDentroException extends Exception {
     public VehiculoYaDentroException(String mensaje) {
         super(mensaje);

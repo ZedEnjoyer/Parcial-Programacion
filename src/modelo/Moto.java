@@ -1,8 +1,8 @@
-package src.modelo;
+package modelo;
 import java.time.LocalDateTime;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
 
 public class Moto extends Vehiculo implements Lavable {
 

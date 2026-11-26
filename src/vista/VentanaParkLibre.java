@@ -1,14 +1,14 @@
-package src.vista;
+package vista;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
-import src.Excepciones.VehiculoYaDentroException;
-import src.dao.VehiculoDAO;
-import src.factory.CreadorVehiculo;
-import src.modelo.Vehiculo;
-import src.dao.VehiculoDAOImpl;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
+import Excepciones.VehiculoYaDentroException;
+import dao.VehiculoDAO;
+import factory.CreadorVehiculo;
+import modelo.Vehiculo;
+import dao.VehiculoDAOImpl;
 
 import java.awt.*;
 import java.sql.SQLException;

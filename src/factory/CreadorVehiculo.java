@@ -1,9 +1,9 @@
-package src.factory;
+package factory;
 import java.time.LocalDateTime;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
-import src.modelo.Vehiculo;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
+import modelo.Vehiculo;
 
 public abstract class CreadorVehiculo {
 

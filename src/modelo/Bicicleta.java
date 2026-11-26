@@ -1,9 +1,9 @@
-package src.modelo;
+package modelo;
 import java.time.Duration;
 import java.time.LocalDateTime;
 
-import src.Excepciones.IdentificadorInvalidoException;
-import src.Excepciones.SalidaInvalidaException;
+import Excepciones.IdentificadorInvalidoException;
+import Excepciones.SalidaInvalidaException;
 
 public class Bicicleta extends Vehiculo {
 
